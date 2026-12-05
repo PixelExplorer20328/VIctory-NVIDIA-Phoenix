@@ -1,4 +1,4 @@
-# VIctory-NVIDIA-Phoenix v1.0.1
+# VIctory-NVIDIA-Phoenix v1.0
 
 𝙁𝙄𝙇𝙀𝙎 𝙄𝙉 𝙍𝙀𝙇𝙀𝘼𝙎𝙀𝙎!!!!!
 

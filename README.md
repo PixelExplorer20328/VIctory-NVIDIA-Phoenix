@@ -1,5 +1,5 @@
 # VIctory-NVIDIA-Phoenix v1.0.1
-
+FILES IN RELEASES!!!!!
 Potato PC and adaptive NVIDIA build for **a certain game 6 (v1.0.2.1)** based on VIctory-Hydra.
 Tuned and verified on **Core i5-9400F (6 threads) + GTX 1660 Super 6GB + 16GB RAM**.
 
